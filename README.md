@@ -5,7 +5,7 @@
 
 A phone-friendly web app for autostereograms (the "hidden 3D picture" posters). Everything runs in the browser; no images leave your device.
 
-**Live site:** https://mendus59.github.io/NotSoMagicEye/
+**Live site:** https://patmendus.com/NotSoMagicEye/
 
 ## Decode
 Take a photo with your phone camera or upload an image. The app:
